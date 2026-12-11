@@ -1,33 +1,54 @@
-# Hi, I’m Modupe
+# Hi, I'm Modupe
 
-I’m a DevOps engineer focused on cloud infrastructure automation,
-infrastructure as code, and platform reliability.
+**DevOps / Platform Engineer: private cloud, image pipelines, Kubernetes, Terraform**
 
-My work includes:
+I build and run the platform layer: machine images, infrastructure as code,
+Kubernetes and the pipelines that tie them together.
 
-- Building VM image pipelines with Packer, Ansible, and GitHub Actions.
-- Developing Terraform modules for CloudStack infrastructure.
-- Implementing infrastructure validation and deployment workflows.
-- Troubleshooting Kubernetes node initialization and autoscaling integrations.
-- Contributing to backup automation and recovery procedures.
+- Build VM image pipelines with Packer, Ansible and GitHub Actions
+- Write and test Terraform modules for private and public cloud
+- Troubleshoot Kubernetes clusters, node bootstrapping and autoscaling
+- Automate backups and write recovery and failover runbooks
 
-Much of my professional work lives in private company repositories.
-My public repositories contain personal projects, labs, and technical
-write-ups that demonstrate my engineering approach.
+Most of my professional work lives in private repositories. The projects
+below are personal labs, built from scratch to show how I work.
 
-## Technologies and Tools
+## Projects
 
-- **Cloud platforms:** AWS, Azure, Apache CloudStack, Proxmox VE
-- **Infrastructure as code:** Terraform, Ansible, AWS CloudFormation
-- **Image building and provisioning:** Packer, cloud-init
-- **Containers and orchestration:** Docker, Kubernetes, Helm
-- **CI/CD and GitOps:** GitHub Actions, Jenkins, Argo CD
-- **Operating systems and scripting:** Linux, Bash, systemd service configuration
-- **Networking:** HAProxy, OPNsense, VPCs, firewalls, load balancing
-- **Identity and access:** Authentik, SAML, OpenID Connect
-- **Storage and recovery:** Ceph, S3-compatible object storage, Proxmox Backup Server
-- **Databases:** MySQL, PostgreSQL
-- **Monitoring and observability:** Prometheus, Grafana, SigNoz, Amazon CloudWatch
+| Project | What it shows | Status |
+| --- | --- | --- |
+| `terraform-aws-platform` | Reusable, tested Terraform modules with a CI pipeline | In progress |
+| `golden-image-factory` | Packer and Ansible image pipeline with scanning and SBOMs | Planned |
+| `gitops-k8s-platform` | Kubernetes platform run by Argo CD, with observability | Planned |
+| `homelab-private-cloud` | Proxmox private cloud with Terraform, Ansible and SSO | Planned |
+| `restore-verify` | Tool that proves backups restore, not just that they ran | Planned |
+| `db-ha-dr-lab` | Database high availability with failover drills and runbooks | Planned |
 
-My experience includes implementation, troubleshooting, lab investigations,
-and operational documentation.
+Earlier work: [Terraform modules for Azure](https://github.com/dupsy-hub?tab=repositories&q=terraform-azure).
+
+## Tech
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+![Packer](https://img.shields.io/badge/Packer-02A8EF?logo=packer&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E)
+![Azure](https://img.shields.io/badge/Azure-0078D4)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+
+Also: Apache CloudStack, cloud-init, Jenkins, HAProxy, OPNsense, Authentik
+(SAML, OIDC), Ceph, Proxmox Backup Server, MySQL, PostgreSQL, SigNoz,
+Amazon CloudWatch.
+
+## Find me
+
+<!-- TODO: add your LinkedIn URL, blog and certifications -->
+- LinkedIn: _coming soon_
