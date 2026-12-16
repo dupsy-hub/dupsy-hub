@@ -17,7 +17,7 @@ below are personal labs, built from scratch to show how I work.
 
 | Project | What it shows | Status |
 | --- | --- | --- |
-| `terraform-aws-platform` | Reusable, tested Terraform modules with a CI pipeline | In progress |
+| [`terraform-aws-platform`](https://github.com/dupsy-hub/terraform-aws-platform) | Four tested AWS modules (VPC, compute, ECS Fargate, observability); CI with plans via GitHub OIDC; Terratest against real AWS | v1.0.0 |
 | `golden-image-factory` | Packer and Ansible image pipeline with scanning and SBOMs | Planned |
 | `gitops-k8s-platform` | Kubernetes platform run by Argo CD, with observability | Planned |
 | `homelab-private-cloud` | Proxmox private cloud with Terraform, Ansible and SSO | Planned |
