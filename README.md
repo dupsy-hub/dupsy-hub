@@ -18,7 +18,7 @@ below are personal labs, built from scratch to show how I work.
 | Project | What it shows | Status |
 | --- | --- | --- |
 | [`terraform-aws-platform`](https://github.com/dupsy-hub/terraform-aws-platform) | Four tested AWS modules (VPC, compute, ECS Fargate, observability); CI with plans via GitHub OIDC; Terratest against real AWS | v1.0.0 |
-| `golden-image-factory` | Packer and Ansible image pipeline with scanning and SBOMs | Planned |
+| [`golden-image-factory`](https://github.com/dupsy-hub/golden-image-factory) | Hardened AWS images with Packer and Ansible; goss tests; a gate that blocks fixable vulnerabilities; signed SBOMs; no stored AWS keys | v1.0.0 |
 | `gitops-k8s-platform` | Kubernetes platform run by Argo CD, with observability | Planned |
 | `homelab-private-cloud` | Proxmox private cloud with Terraform, Ansible and SSO | Planned |
 | `restore-verify` | Tool that proves backups restore, not just that they ran | Planned |
