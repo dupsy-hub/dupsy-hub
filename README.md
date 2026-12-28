@@ -21,7 +21,7 @@ below are personal labs, built from scratch to show how I work.
 | [`golden-image-factory`](https://github.com/dupsy-hub/golden-image-factory) | Hardened AWS images with Packer and Ansible; goss tests; a gate that blocks fixable vulnerabilities; signed SBOMs; no stored AWS keys | v1.0.0 |
 | [`gitops-k8s-platform`](https://github.com/dupsy-hub/gitops-k8s-platform) | Kubernetes platform run by Argo CD from Git; secrets in a vault; HTTPS; Prometheus and Grafana; gradual releases that roll back by themselves; the whole platform rebuilt and tested on pull requests that change it | v1.0.0 |
 | [`homelab-private-cloud`](https://github.com/dupsy-hub/homelab-private-cloud) | Proxmox private cloud with Terraform and Ansible, built and tested inside GitHub Actions for $0; single sign-on with Authentik for Grafana and Proxmox itself; firewall that also covers Docker | v1.0.0 |
-| `restore-verify` | Tool that proves backups restore, not just that they ran | Planned |
+| [`restore-verify`](https://github.com/dupsy-hub/restore-verify) | Go tool that proves PostgreSQL backups restore, not just that they ran: pg_dump and pgBackRest restored into a throwaway database and checked, restore time and data loss measured, a point-in-time rescue after a staged DELETE, five broken backups caught, Grafana dashboard | v1.0.0 |
 | `db-ha-dr-lab` | Database high availability with failover drills and runbooks | Planned |
 
 Earlier work: [Terraform modules for Azure](https://github.com/dupsy-hub?tab=repositories&q=terraform-azure).
